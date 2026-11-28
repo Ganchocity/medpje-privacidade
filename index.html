@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Extensão MedPJe</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --border-soft: #e2e8f0;
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --emerald-bg: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --emerald-text: #047857;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.12);
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #0369a1);
+      color: #ffffff;
+      padding: 32px 36px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      color: #e0f2fe;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+    header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+    header p {
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    main {
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    section h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border-soft);
+    }
+    section p, section li {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    section p + p {
+      margin-top: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    strong {
+      color: var(--text);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #0369a1;
+    }
+    .highlight-box {
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      border-left: 4px solid #10b981;
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--emerald-text);
+    }
+    .highlight-box strong {
+      color: #065f46;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1px solid var(--border-soft);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      color: var(--text);
+      font-weight: 700;
+    }
+    td {
+      color: var(--muted);
+    }
+    .en-summary {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+    }
+    .en-summary h2 {
+      border-bottom-color: var(--border);
+    }
+    footer {
+      background: #f1f5f9;
+      border-top: 1px solid var(--border-soft);
+      padding: 20px 36px;
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    @media (max-width: 640px) {
+      header, main, footer { padding: 22px 18px; }
+      header h1 { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Chrome Web Store • LGPD (Lei nº 13.709/2018) • Versão 2.1.1</div>
+      <h1>Política de Privacidade — MedPJe</h1>
+      <p>
+        Transparência sobre coleta, armazenamento local, uso estritamente funcional e proteção de dados na extensão MedPJe para Google Chrome.
+      </p>
+    </header>
+
+    <main>
+      <div class="highlight-box">
+        <strong>Resumo de Privacidade:</strong> O <strong>MedPJe</strong> não exibe anúncios, não vende nem comercializa dados pessoais, não realiza rastreamento de navegação (tracking/profiling) e não transmite conteúdo clínico de prontuários, laudos em PDF ou autos judiciais para servidores do desenvolvedor. Todos os dados assistenciais e documentos ficam armazenados exclusivamente no navegador e no computador do próprio usuário.
+      </div>
+
+      <section>
+        <h2>1. Identificação do Controlador e Finalidade Única (Single Purpose)</h2>
+        <p>
+          A extensão <strong>MedPJe</strong> (desenvolvida e mantida por <strong>Carla Herick Silva Felix</strong>, contato: <code>caralaherick@outlook.com</code>, telefone/WhatsApp: <code>(88) 9.9998-5046</code>) é uma ferramenta de produtividade voltada exclusivamente a <strong>Peritos Judiciais</strong> que utilizam o sistema <strong>PJe (Processo Judicial Eletrônico — <code>*.jus.br</code>)</strong>.
+        </p>
+        <p>
+          Sua finalidade única é auxiliar o perito na organização da pauta de perícias, download em lote de autos digitais diretamente do tribunal, gestão de prontuário médico pericial local, geração de laudos e certidões em PDF, monitoramento de prazos e conciliação financeira com relatórios do sistema AJG.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Quais Dados São Tratados e Onde Ficam Armazenados</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Categoria de Dado</th>
+              <th>Exemplos</th>
+              <th>Onde Fica / Para Onde Vai</th>
+              <th>Finalidade Estrita</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Identificação e Licenciamento</strong></td>
+              <td>Nome/Identificador digitado pelo perito (<code>userName</code>), identificadores técnicos gerados localmente (<code>userId</code> e <code>deviceId</code>)</td>
+              <td>Armazenado no navegador (<code>chrome.storage.local</code> / <code>sync</code>) e enviado ao servidor de licenças da extensão (<code>script.google.com</code>)</td>
+              <td>Ativação da assinatura, vinculação segura da licença ao navegador/máquina, exibição de validade e cota de ciclo.</td>
+            </tr>
+            <tr>
+              <td><strong>Auditoria de Protocolos (Extrato)</strong></td>
+              <td>Data/hora, nº do processo (CNJ), nome da parte autora constante na pauta, tipo de ato (Laudo ou Ausência) e nome do arquivo</td>
+              <td>Armazenado localmente e enviado ao servidor de faturamento (<code>script.google.com</code>) apenas quando um protocolo é concluído no PJe</td>
+              <td>Contabilização de franquia (ex.: 30 laudos inclusos), geração de extrato auditável para o perito e trava anti-duplicidade.</td>
+            </tr>
+            <tr>
+              <td><strong>Dados Processuais, Clínicos e Financeiros</strong></td>
+              <td>Pauta sincronizada, calendário, prontuário médico, anamnese, exame físico, fotos clínicas, respostas de quesitos, perfil CRM/RQE, CSVs AJG e PDFs dos autos</td>
+              <td><strong>100% Local</strong> no navegador (<code>chrome.storage.local</code> / <code>IndexedDB</code>) e na pasta local escolhida pelo usuário (<code>Downloads/MedPJe/</code>). <strong>Nunca enviados</strong> ao servidor do desenvolvedor.</td>
+              <td>Execução das funcionalidades do Painel de Controle, Prontuário Médico Pericial, Painel TV e download direto dos PDFs do PJe.</td>
+            </tr>
+            <tr>
+              <td><strong>Sessão Autenticada do PJe (<code>*.jus.br</code>)</strong></td>
+              <td>Cookies de sessão HTTP do tribunal já aberto pelo perito no Chrome</td>
+              <td>Lidos em tempo de execução exclusivamente no navegador do usuário para autenticar chamadas diretas ao próprio portal <code>*.jus.br</code></td>
+              <td>Permitir download consolidado de autos e abertura de links assinados sem exigir redigitação de senha. Senhas e certificados ICP-Brasil <strong>nunca são lidos ou armazenados</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Ponte Opcional de IA Web</strong></td>
+              <td>Texto de resumo ou quesitos preparado no Prontuário</td>
+              <td>Salvo temporariamente em <code>chrome.storage.local</code> e colado apenas na aba aberta de IA Web escolhida pelo usuário (<code>chatgpt.com</code>, <code>claude.ai</code>, <code>gemini.google.com</code>)</td>
+              <td>Auxiliar o perito na redação de respostas a quesitos, somente quando acionado manualmente pelo botão correspondente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>3. Justificativa de Permissões da Extensão</h2>
+        <ul>
+          <li><strong><code>activeTab</code> e <code>scripting</code>:</strong> interagir com a aba ativa do PJe apenas durante ações iniciadas pelo perito (coleta da pauta ou protocolo assistido).</li>
+          <li><strong><code>tabs</code>:</strong> localizar a aba autenticada do PJe aberta pelo perito e abrir os autos processuais, Painel de Controle ou Painel TV em nova aba/janela.</li>
+          <li><strong><code>downloads</code>:</strong> salvar autos processuais em PDF, laudos gerados localmente, agendas <code>.ics</code> e relatórios na subpasta configurada pelo usuário.</li>
+          <li><strong><code>storage</code> e <code>unlimitedStorage</code>:</strong> persistir pautas, prontuários clínicos, configurações de perfil e logs localmente com funcionamento offline.</li>
+          <li><strong><code>cookies</code>:</strong> utilizar exclusivamente a sessão já autenticada pelo próprio perito nos domínios <code>https://*.jus.br/*</code> para leitura/download autorizado dos autos.</li>
+          <li><strong><code>alarms</code>:</strong> retomar filas de downloads longas caso o Service Worker MV3 entre em suspensão.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Conformidade com a Política de Uso Limitado (Google Chrome Web Store Limited Use)</h2>
+        <p>
+          O uso de informações recebidas ou tratadas pela extensão <strong>MedPJe</strong> adere estritamente às Políticas do Programa para Desenvolvedores da Chrome Web Store, incluindo os requisitos de <strong>Uso Limitado</strong>:
+        </p>
+        <ul>
+          <li><strong>Não venda nem cessão a terceiros:</strong> nenhum dado do usuário ou de processos é vendido, alugado ou transferido para corretoras de dados, plataformas de publicidade ou terceiros não autorizados.</li>
+          <li><strong>Ausência de publicidade e perfilamento:</strong> os dados nunca são usados para exibição de anúncios personalizados, pontuação de crédito ou criação de perfis comportamentais.</li>
+          <li><strong>Sem leitura humana desnecessária:</strong> os registros mínimos de licença e extrato existem apenas para operação técnica da assinatura e auditoria financeira solicitada pelo próprio assinante, com acesso restrito à manutenção de suporte quando requisitado pelo usuário.</li>
+          <li><strong>Sem código remoto:</strong> todo o código executável da extensão está empacotado localmente em conformidade com o Manifest V3.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Segurança, Retenção e Direitos do Titular (LGPD — Lei nº 13.709/2018)</h2>
+        <p>
+          As comunicações entre a extensão e o servidor de licenças utilizam protocolo criptografado <strong>HTTPS</strong> e validação de integridade criptográfica (<strong>HMAC-SHA256</strong>). Os dados clínicos e processuais armazenados localmente permanecem sob controle exclusivo do usuário em seu dispositivo.
+        </p>
+        <p>
+          Em conformidade com a <strong>LGPD (Art. 18)</strong>, o usuário pode a qualquer momento:
+        </p>
+        <ul>
+          <li><strong>Excluir todos os dados locais:</strong> limpando os dados da extensão nas configurações do Chrome ou desinstalando a extensão MedPJe.</li>
+          <li><strong>Solicitar acesso, correção ou exclusão dos registros de licença e extrato no servidor:</strong> enviando solicitação para <code>caralaherick@outlook.com</code> informando seu <code>ID do Usuário (userId)</code> ou nome cadastrado. As solicitações são atendidas em até 15 dias úteis.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Alterações nesta Política e Contato</h2>
+        <p>
+          Esta Política de Privacidade pode ser atualizada para refletir melhorias funcionais ou adequações regulatórias, mantendo a data de vigência visível nesta página.
+        </p>
+        <p>
+          <strong>Responsável / Encarregado (DPO):</strong> Carla Herick Silva Felix<br>
+          <strong>E-mail:</strong> <code>caralaherick@outlook.com</code><br>
+          <strong>WhatsApp / Suporte:</strong> <code>(88) 9.9998-5046</code><br>
+          <strong>Última atualização:</strong> 28 de novembro de 2026 (Versão 2.1.1)
+        </p>
+      </section>
+
+      <section class="en-summary" lang="en">
+        <h2>7. Privacy Policy Summary (English — For Chrome Web Store Review)</h2>
+        <p>
+          <strong>MedPJe</strong> is a productivity extension designed strictly for court-appointed medical experts using Brazil's PJe electronic court system (<code>*.jus.br</code>).
+        </p>
+        <ul>
+          <li><strong>Data Collected &amp; Transmitted:</strong> Only the user-entered display name (<code>userName</code>), locally generated license/device identifiers (<code>userId</code>, <code>deviceId</code>), and minimal filing audit entries (CNJ case number, party name from the schedule, filing type, filename, and timestamp) are sent over HTTPS to the extension's license/billing endpoint (<code>script.google.com</code>) solely for license validation and quota/billing tracking.</li>
+          <li><strong>Local-Only Data:</strong> All clinical medical records, physical examination notes, photos, questionnaires, AJG financial spreadsheets, schedules, and downloaded court PDFs are stored strictly locally in the user's browser (<code>chrome.storage.local</code> / <code>IndexedDB</code>) and local <code>Downloads/MedPJe/</code> directory — never uploaded to developer servers.</li>
+          <li><strong>Cookies &amp; Permissions:</strong> Session cookies on <code>https://*.jus.br/*</code> are accessed locally at runtime strictly to authenticate user-initiated downloads from the already logged-in PJe tab; passwords and ICP-Brasil certificates are never read or stored.</li>
+          <li><strong>Limited Use Compliance:</strong> MedPJe does not sell user data, transfer data to third-party brokers or advertisers, or use data for tracking or unrelated purposes. Contact for data deletion requests: <code>caralaherick@outlook.com</code>.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span><strong>MedPJe</strong> — Automação Pericial &amp; Gestão PJe</span>
+      <span>Vigência: 28/11/2026 • Contato: caralaherick@outlook.com</span>
+    </footer>
+  </div>
+</body>
+</html>
